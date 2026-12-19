@@ -2,6 +2,12 @@
   "name": "b13/form-custom-templates",
   "type": "typo3-cms-extension",
   "description" : "Form Custom Templates - Enable custom templates for emails sent using TYPO3's form framework email finishers",
+  "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=form-custom-templates",
+  "support": {
+    "docs": "https://github.com/b13/form-custom-templates#readme",
+    "source": "https://github.com/b13/form-custom-templates",
+    "issues": "https://github.com/b13/form-custom-templates/issues"
+  },
   "license": "GPL-2.0-or-later",
   "autoload": {
     "psr-4": {
